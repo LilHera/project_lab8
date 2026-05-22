@@ -1,0 +1,4 @@
+<Solution>
+  <Project Path="Resto.Core/Resto.Core.csproj" />
+  <Project Path="Resto.UI/Resto.UI.csproj" />
+</Solution>
